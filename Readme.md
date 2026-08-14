@@ -1,3 +1,5 @@
+
+
 # DATA_ANALYSIS_PYTHON
 <div align="center">
     <img src="./sample.png" alt="ExpertGPT-logo" width="100%"  style="border-radius: 0%; padding-bottom: 20px"/>
@@ -22,10 +24,9 @@ python3 preprocess.py
 python3 regist_chromadb_scaled.py
 python3 regist_rhymes.py
 ```
-This command make `DB` directory and regist from `data\DATASET_MASTER.xlsx`
+This command make `DB` directory and regist from `data/dataset.feather`
 
 ## Running Gradio Server
 ```bash
 gradio interface.py
 ```
-
